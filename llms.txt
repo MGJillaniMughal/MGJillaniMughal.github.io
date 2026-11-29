@@ -1,14 +1,21 @@
 # Muhammad Ghulam Jillani
 
-> Muhammad Ghulam Jillani is the Founder & CEO and Lead AI Engineer of Jillani SofTech (https://jillanisoftech.com/), an enterprise AI engineering consultancy. 22+ production AI systems for 27+ enterprise clients, $870K+ documented client savings, 100% job success on Upwork. Claude Certified Architect, AWS, Azure and GCP certified, Top 100 Global Kaggle Master, LinkedIn Top Voice in AI.
+> Muhammad Ghulam Jillani is a forward deployed AI engineer and Principal Generative AI Architect, and the Founder and CEO of Jillani SofTech (https://jillanisoftech.com/), an enterprise AI engineering consultancy. He embeds with client teams and builds RAG systems, AI agents, LLM products, n8n automation and MLOps inside the client's own cloud. 22+ production AI systems for 27+ enterprise clients, $870K+ documented client savings, 47% average efficiency gain, 100% job success on Upwork. 2x Claude Certified Architect (Anthropic, Professional and Foundations), AWS, Azure and GCP professional certificates, Top 100 Global Kaggle Master, 24x LinkedIn Top Voice in AI.
+
+## Forward deployed engineering
+- [Forward deployed AI engineer](https://mgjillanimughal.github.io/forward-deployed-engineer.html): what the role is, the 8 responsibilities he carries on client engagements, where he has done it, and how the first 14 days run
+- [About](https://mgjillanimughal.github.io/about.html): career timeline with responsibilities per role, credentials and verification links
 
 ## Proof of work
-- [Case studies](https://mgjillanimughal.github.io/work.html): 9 production systems in detail, with results and testimonials
-- [All 12 company case records](https://jillanisoftech.com/case-studies.html): production numbers on the company site
+- [Case studies](https://mgjillanimughal.github.io/work.html): 9 production systems in detail, with results and client quotes
+- [Legal contract review RAG](https://mgjillanimughal.github.io/case-legaldoc-ai.html): 91% citation accuracy, 0 hallucinated citations, 2 days to 2 minutes
+- [Clinical decision support](https://mgjillanimughal.github.io/case-mediq-insights.html): HIPAA-compliant, 91% factual accuracy inside a US hospital network
+- [Voice AI agent](https://mgjillanimughal.github.io/case-voice-ai-agent.html): 80%+ of tier-1 calls handled, under 1 second latency
+- [Revenue operations agents](https://mgjillanimughal.github.io/case-revenue-operations-platform.html): $340K pipeline in 6 months
+- [Company case records](https://jillanisoftech.com/case-studies): more systems, with production numbers, on the company site
+
+## Working together
 - [Services and engagement models](https://mgjillanimughal.github.io/services.html)
 - [Pricing](https://mgjillanimughal.github.io/pricing.html): scoped ranges, confirmed in writing after a free call
-
-## Company
+- [Contact](https://mgjillanimughal.github.io/contact.html): m.g.jillani@jillanisoftech.com, or book a free 30 minute scoping call at https://calendly.com/jillanisoftech/30min
 - [Jillani SofTech](https://jillanisoftech.com/): the consultancy he founded and leads
-- [About](https://mgjillanimughal.github.io/about.html): career, credentials and verification links
-- [Contact](https://mgjillanimughal.github.io/contact.html): m.g.jillani@jillanisoftech.com

@@ -65,10 +65,10 @@ function toast(msg, kind = 'good') {
   const el = document.getElementById('typed');
   if (!el) return;
   const lines = [
-    'I Build Enterprise AI That Pays For Itself.',
-    'RAG Systems. LLM Copilots. Real ROI.',
-    'From Discovery to Production in Weeks.',
-    '27+ Enterprises. 47% Efficiency Gains.'
+    'I embed with your team and ship AI to production.',
+    'Forward deployed, in your cloud, on your data.',
+    'RAG systems, AI agents and LLM products.',
+    '22+ systems live for 27+ enterprise clients.'
   ];
   if (RM) { el.textContent = lines[0]; return; }
   let li = 0, ci = 0, del = false;

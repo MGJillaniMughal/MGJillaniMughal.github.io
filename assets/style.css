@@ -1457,3 +1457,13 @@ a.cert:hover{transform:translateY(-4px);border-color:rgba(92,201,251,.5)}
 .nda-note strong{color:#fff}
 /* shield mark replaces initials on anonymised quotes */
 .tav i{font-size:.95rem;color:#8fdaff}
+
+
+/* ---- V3 additions (2026-11-29) ------------------------------------------ */
+.tl-d{font-size:.78rem;color:var(--mut);line-height:1.6;margin:.3rem 0 1.1rem;max-width:64ch}
+.ski-note{font-size:.74rem;color:var(--mut-2);line-height:1.5;padding-bottom:.55rem;border-bottom:1px solid var(--line)}
+.ski:last-child .ski-note{border-bottom:0;padding-bottom:0}
+/* The global nav::before backdrop was also being drawn by the breadcrumb and the page-to-page nav.
+   On the breadcrumb it covered the whole sub-navigation bar, so none of its links could be clicked. */
+nav.crumbs::before{content:none}
+nav.pagenav::before{pointer-events:none}

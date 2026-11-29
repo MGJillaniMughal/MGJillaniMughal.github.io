@@ -1,4 +1,71 @@
-# Portfolio site: what changed and how to deploy
+# Portfolio site V3 (29 Nov 2026): what changed
+
+Deploy is unchanged: copy this folder over the repo root, commit, push. No build step.
+`style.css` and `app.js` both changed, so every page now requests them at `?v=28`.
+
+## Positioning
+- Sitewide title is now **Forward Deployed AI Engineer**, with Founder and CEO and
+  Principal Generative AI Architect alongside it. "Lead AI Engineer" is gone from every page,
+  the footer, the share image and the structured data.
+- New page `forward-deployed-engineer.html`: what the role is, the 8 responsibilities, 4
+  engagements where the work ran inside the client's environment, the first 14 days, and 6
+  questions with FAQ structured data. Linked from the home page, About, Services, every
+  footer, the sitemap and `llms.txt`.
+- Home page has a "Forward Deployed, Inside Your Team" section. About has the 8
+  responsibilities and a career timeline with 1 line of responsibilities per role.
+  Services "How I work" is now the forward deployed sequence, sprint by sprint.
+
+## Corrections worth knowing about
+- **Cloud credentials.** The site said "AWS Certified Solutions Architect", "Microsoft
+  Certified: Azure AI Engineer Associate" and "Google Cloud Certified". Those are proctored
+  exam titles. The cards, copy and structured data now carry the real names: AWS Cloud
+  Solutions Architect Professional Certificate, Azure AI Fundamentals (AI-900) Exam Prep
+  Specialization, Advanced Machine Learning on Google Cloud Specialization.
+- **Claude Certified Architect, Professional** added everywhere, with its Credly link.
+- **Pricing FAQ structured data** listed 4 of the 5 visible questions. It is now built from
+  the page.
+- **Broken download.** The hero button pointed at a PDF file name that is not in the repo.
+  It now downloads `Muhammad_Ghulam_Jillani_Lead_AI_Project_Portfolio.pdf`, replaced with
+  the updated 6-page version.
+- **Sub-navigation links could not be clicked.** On all 15 inner pages the breadcrumb and the
+  jump links under the header (Profile, Achievements and so on) were covered by an invisible
+  layer: the global `nav::before` backdrop was also being drawn by `nav.crumbs`. Fixed with
+  2 CSS rules at the end of `style.css`. The links are also brighter now, since the same
+  layer was dimming them.
+- **12 dead deep links** into jillanisoftech.com. The company site moved to clean URLs and
+  new case ids, so links such as `case-studies.html#legal-ai` opened the top of the page.
+  Each one now points at the current anchor.
+- Removed 2 figures that are not in the fact sheet: "97.9% Peak Model Accuracy" and
+  "500+ Markets Analysed". Replaced with 22+ systems and 27+ clients.
+- Removed the self-rated skill percentages (95%, 93% and so on). Each tool now has 1 line
+  saying what it is used for.
+- Model names updated to the current generation on the Services page. Case studies name the
+  model family only, so they do not date.
+- `nationality` removed from the structured data, in line with the no-location rule.
+- Every `target="_blank"` link now carries `rel="noopener"`.
+- The title line in the hero and on About no longer splits into columns on phones.
+
+## SEO
+- Every page has a keyword-led title of 60 characters or fewer and a unique description.
+  Case study titles now lead with the system and its result.
+- Person structured data rebuilt: job title, `hasOccupation` with the forward deployed
+  responsibilities, corrected credentials, awards. FAQ structured data on Services is
+  generated from the same list as the visible answers, so the 2 cannot drift apart.
+- `robots.txt` names the AI search crawlers. `sitemap.xml` has 16 URLs dated 2026-11-29.
+- Link text on the home page case cards now says what the link opens.
+- New share image (`assets/og-cover.png`) with the new title.
+
+## Still open (unchanged from the last pass)
+- The contact form still hands off to the visitor's mail app. A Formspree endpoint would
+  turn it into a real submission.
+- No analytics or Search Console on this site.
+- 3 cloud credential cards still open the Credly profile, not an individual record.
+- Case study pages name the person quoted (for example on the legal and retail cases) while
+  the Work page lists the same quotes by role and sector. Pick 1 approach and I will apply it.
+
+---
+
+# Earlier pass (August 2026)
 
 ## Deploy
 Copy the contents of this folder over your repo root, commit, push. GitHub Pages
